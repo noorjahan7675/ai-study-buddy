@@ -14,6 +14,7 @@ Features
 - Explain difficult topics in simple language.
 - Summarize study notes.
 - Generate practice quizzes.
+
 - Help students improve their English.
 - Provide useful study tips.
 
