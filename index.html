@@ -14,6 +14,16 @@
     <button onclick="startLearning()">Start Learning</button>
 
 <p id="message"></p>
+    <h2>Ask Your Study Question 📖</h2>
+
+<textarea id="studentQuestion"
+placeholder="Type your question here..."></textarea>
+
+<br><br>
+
+<button onclick="askQuestion()">Ask Question</button>
+
+<p id="answer"></p>
 
 <script>
 function startLearning() {
@@ -21,5 +31,21 @@ function startLearning() {
     "Great! Your learning journey starts now! 📚";
 }
 </script>
+    function askQuestion() {
+    let question = document.getElementById("studentQuestion").value;
+
+    if (question.trim() === "") {
+        document.getElementById("answer").textContent =
+        "Please type a question first!";
+    }
+    else if (question.toLowerCase().includes("ethical")) {
+        document.getElementById("answer").textContent =
+        "Ethical hacking skills include networking, Linux, Python, web security, problem solving and responsible disclosure. Always practise with permission!";
+    }
+    else {
+        document.getElementById("answer").textContent =
+        "Great question! Keep learning and exploring!";
+    }
+}
 </body>
 </html>
