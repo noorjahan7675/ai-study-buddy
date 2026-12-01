@@ -11,6 +11,15 @@
     <p>Your personal learning assistant.</p>
     <h2>What can I help you learn today?</h2>
     <p>Ask questions and improve your knowledge!</p>
-    <button>Start Learning</button>
+    <button onclick="startLearning()">Start Learning</button>
+
+<p id="message"></p>
+
+<script>
+function startLearning() {
+    document.getElementById("message").textContent =
+    "Great! Your learning journey starts now! 📚";
+}
+</script>
 </body>
 </html>
