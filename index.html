@@ -20,7 +20,38 @@
 
     <p id="message"></p>
 
-    <h2>Ask Your Study Question 📖</h2>
+    
+<section class="subjects">
+    <h2>📚 Choose Your Subject</h2>
+    <p>Select a subject to start learning!</p>
+
+    <div class="subject-grid">
+
+        <button onclick="selectSubject('Python')">
+            🐍 Python Programming
+        </button>
+
+        <button onclick="selectSubject('C Programming')">
+            💻 C Programming
+        </button>
+
+        <button onclick="selectSubject('DBMS')">
+            🗄️ Database Management
+        </button>
+
+        <button onclick="selectSubject('Computer Networks')">
+            🌐 Computer Networks
+        </button>
+
+        <button onclick="selectSubject('Ethical Hacking')">
+            🔐 Ethical Hacking
+        </button>
+
+    </div>
+
+    <div id="subjectResult"></div>
+</section>
+<h2>Ask Your Study Question 📖</h2>
 
     <textarea id="studentQuestion"
     placeholder="Type your question here..."></textarea>
