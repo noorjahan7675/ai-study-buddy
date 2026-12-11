@@ -73,3 +73,49 @@ button {
 }
 
 }
+/* Subject Selection Design */
+
+.subjects {
+    margin: 40px auto;
+    padding: 20px;
+    max-width: 750px;
+}
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.subject-grid button {
+    padding: 18px 10px;
+    border: none;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #315bdc;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.subject-grid button:hover {
+    background: #315bdc;
+    color: white;
+}
+
+#subjectResult {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    color: #333;
+}
+
+@media (max-width: 450px) {
+    .subject-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
