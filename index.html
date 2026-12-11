@@ -87,7 +87,27 @@
         }
     }
 
-    </script>
+  
+function selectSubject(subject) {
+
+    let topics = {
+        "Python": ["Variables", "Data Types", "Loops", "Functions"],
+        "C Programming": ["Variables", "Arrays", "Pointers", "Functions"],
+        "DBMS": ["Database Basics", "SQL", "Tables", "Keys"],
+        "Computer Networks": ["IP Address", "Protocols", "LAN", "WAN"],
+        "Ethical Hacking": ["Networking Basics", "Linux", "Cybersecurity", "Web Security"]
+    };
+
+    let result = document.getElementById("subjectResult");
+
+    result.innerHTML =
+        "<h3>📖 " + subject + "</h3>" +
+        "<p>Start learning these topics:</p>" +
+        "<ul>" +
+        topics[subject].map(topic => "<li>" + topic + "</li>").join("") +
+        "</ul>";
+}
+  </script>
 
 </body>
 </html>
